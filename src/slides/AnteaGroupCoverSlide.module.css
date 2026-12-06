@@ -1,0 +1,213 @@
+.cover,
+:global(.deck[data-project-id="antea-group-keynote"]) {
+  --brand-orange: #fe7800;
+  --accent: #a84400;
+  --background: #fffaf5;
+  --foreground: #30343b;
+  --muted-foreground: #555b63;
+  --card: #ffffff;
+  --surface-overlay: #ffffff;
+  --border: #e6d9cd;
+  --primary: var(--accent);
+  --primary-foreground: #ffffff;
+  --bg-deep: var(--background);
+  --surface: var(--card);
+  --text: var(--foreground);
+  --text-muted: var(--muted-foreground);
+  --orange: var(--accent);
+  --purple: #596775;
+  --purple-deep: #374653;
+  --cyan: #516777;
+  --blue-glow: var(--cyan);
+  --pink: #9d4a3b;
+  --green: #3f695d;
+}
+
+.cover {
+  background: var(--background);
+  color: var(--foreground);
+  padding: 0 0 44px 0;
+}
+
+.cover :global(.accent-bar),
+:global(.deck[data-project-id="antea-group-keynote"] .accent-bar) {
+  background: var(--brand-orange);
+}
+
+.cover :global(.content-frame) {
+  position: relative;
+  min-height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.orb1 {
+  width: 520px; height: 520px;
+  top: -120px; right: -80px;
+  background: radial-gradient(circle at 40% 40%, var(--brand-orange), color-mix(in srgb, var(--brand-orange) 30%, transparent) 50%, transparent 70%);
+}
+.orb2 {
+  width: 380px; height: 380px;
+  bottom: -80px; right: 140px;
+  background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 75%);
+}
+.orb3 {
+  width: 260px; height: 260px;
+  top: 60px; right: 280px;
+  background: radial-gradient(circle at 50% 50%, color-mix(in srgb, var(--brand-orange) 32%, transparent), transparent 75%);
+}
+
+.content {
+  position: relative;
+  z-index: 10;
+  max-width: 700px;
+}
+
+.watermark {
+  position: absolute;
+  right: 72px;
+  bottom: 78px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0.26;
+}
+
+.watermarkIcon {
+  width: 22px;
+  height: 22px;
+  object-fit: contain;
+  opacity: 0.78;
+}
+
+.watermarkText {
+  font-weight: 800;
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  background: linear-gradient(135deg, var(--accent), var(--brand-orange));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.72;
+}
+
+.eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.content h1 {
+  font-size: clamp(48px, 5.5vw, 80px);
+  font-weight: 900;
+  line-height: 1.05;
+  letter-spacing: -2.5px;
+  margin-bottom: 24px;
+}
+
+.highlight {
+  color: var(--accent);
+}
+
+.subtitle {
+  font-size: clamp(16px, 1.8vw, 20px);
+  font-weight: 300;
+  color: var(--muted-foreground);
+  line-height: 1.65;
+  margin-bottom: 48px;
+  max-width: 580px;
+}
+
+.meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding: 14px 28px;
+  background: var(--surface-overlay);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  backdrop-filter: blur(8px);
+}
+
+.metaItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.metaLabel {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: var(--muted-foreground);
+}
+
+.metaValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+.metaDivider {
+  width: 1px;
+  height: 32px;
+  background: var(--border);
+}
+
+.metaRole {
+  font-size: 12px;
+  color: var(--muted-foreground);
+}
+
+.logos {
+  position: relative;
+  z-index: 10;
+  margin-left: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 32px 40px;
+  background: var(--surface-overlay);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  backdrop-filter: blur(8px);
+}
+
+.logoItem {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoMark {
+  width: 36px;
+  height: 36px;
+  object-fit: contain;
+}
+
+.logoText {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--foreground);
+  letter-spacing: -0.3px;
+}
+
+.logoDivider {
+  width: 48px;
+  height: 1px;
+  background: var(--border);
+}
+
+.anteaGroup {
+  display: block;
+  width: 172px;
+  height: auto;
+}
