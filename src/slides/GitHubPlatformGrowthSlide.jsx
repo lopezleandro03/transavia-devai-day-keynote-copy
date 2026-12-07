@@ -111,9 +111,15 @@ export default function GitHubPlatformGrowthSlide({ index }) {
           )}
         </EditableList>
 
-        <Editable as="p" id="githubGrowth.source" className={styles.source}>
-          Includes public and private repositories. Each year is the 12 months ending September 30.
-        </Editable>
+        <p className={styles.source}>
+          <Editable as="span" id="githubGrowth.source">
+            Includes public and private repositories. Each year is the 12 months ending September 30.
+          </Editable>
+          {' Source: GitHub Octoverse 2026 · '}
+          <a href="https://octoverse.github.com/" target="_blank" rel="noopener noreferrer" style={{ color: 'inherit', textDecoration: 'underline' }}>
+            https://octoverse.github.com/
+          </a>
+        </p>
       </div>
 
       <BottomBar text={<Editable as="span" id="githubGrowth.footer">Transavia DevAI Day</Editable>} />
