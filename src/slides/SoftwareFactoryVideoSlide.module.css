@@ -92,6 +92,13 @@
   font-size: 27px;
 }
 
+.references {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px 20px;
+}
+
 .watchLink {
   color: var(--muted-foreground);
   font-size: 15px;

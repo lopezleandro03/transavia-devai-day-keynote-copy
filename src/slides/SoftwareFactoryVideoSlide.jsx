@@ -43,15 +43,26 @@ export default function SoftwareFactoryVideoSlide({ index }) {
             </button>
           )}
         </div>
-        <a
-          className={styles.watchLink}
-          href={`https://www.youtube.com/watch?v=${videoId}&t=${startSeconds}s`}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={(event) => event.stopPropagation()}
-        >
-          <Editable as="span" id="softwareFactoryVideo.link">Watch on YouTube</Editable>
-        </a>
+        <div className={styles.references}>
+          <a
+            className={styles.watchLink}
+            href="https://githubnext.com/talks/the-factory-mindset/"
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <Editable as="span" id="softwareFactoryVideo.session">GitHub Universe session: The Factory Mindset</Editable>
+          </a>
+          <a
+            className={styles.watchLink}
+            href={`https://www.youtube.com/watch?v=${videoId}&t=${startSeconds}s`}
+            target="_blank"
+            rel="noopener noreferrer"
+            onClick={(event) => event.stopPropagation()}
+          >
+            <Editable as="span" id="softwareFactoryVideo.link">Watch on YouTube</Editable>
+          </a>
+        </div>
       </div>
 
       <BottomBar text={<Editable as="span" id="softwareFactoryVideo.footer">Antea Group Keynote</Editable>} />
