@@ -74,7 +74,7 @@ export default function SpecifyTheWorkSlide({ index }) {
                 One ambiguous requirement
               </Editable>
               <Editable as="p" id="specifyWork.requirement" className={styles.quote}>
-                "Make online check-in faster."
+                "Make it faster to turn field notes into site inspection reports."
               </Editable>
             </div>
             <div className={styles.paths}>
