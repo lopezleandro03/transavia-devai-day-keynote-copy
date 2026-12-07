@@ -44,6 +44,9 @@ export default function SoftwareFactoryVideoSlide({ index }) {
           )}
         </div>
         <div className={styles.references}>
+          <Editable as="span" id="softwareFactoryVideo.presenter" className={styles.watchLink}>
+            Peli de Halleux · Principal Research Software Development Engineer, GitHub Next
+          </Editable>
           <a
             className={styles.watchLink}
             href="https://githubnext.com/talks/the-factory-mindset/"
@@ -51,16 +54,7 @@ export default function SoftwareFactoryVideoSlide({ index }) {
             rel="noopener noreferrer"
             onClick={(event) => event.stopPropagation()}
           >
-            <Editable as="span" id="softwareFactoryVideo.session">GitHub Universe session: The Factory Mindset</Editable>
-          </a>
-          <a
-            className={styles.watchLink}
-            href={`https://www.youtube.com/watch?v=${videoId}&t=${startSeconds}s`}
-            target="_blank"
-            rel="noopener noreferrer"
-            onClick={(event) => event.stopPropagation()}
-          >
-            <Editable as="span" id="softwareFactoryVideo.link">Watch on YouTube</Editable>
+            <Editable as="span" id="softwareFactoryVideo.session">GitHub Universe 2026 · October 29, 2026</Editable>
           </a>
         </div>
       </div>
