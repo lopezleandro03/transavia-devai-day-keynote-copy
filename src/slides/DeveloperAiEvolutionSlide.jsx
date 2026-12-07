@@ -93,7 +93,7 @@ export default function DeveloperAiEvolutionSlide({ index }) {
         </EditableList>
       </div>
 
-      <BottomBar text={<Editable as="span" id="aiEvolution.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="aiEvolution.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

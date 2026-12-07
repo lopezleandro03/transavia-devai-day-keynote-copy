@@ -53,7 +53,7 @@ export default function SddFrameworksSlide({ index }) {
           Different tools, one principle: the spec becomes the source of truth.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="sddFrameworks.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="sddFrameworks.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

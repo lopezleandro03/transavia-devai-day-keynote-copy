@@ -89,7 +89,7 @@ export default function ClosingCallSlide({ index }) {
           </div>
         </div>
       </div>
-      <BottomBar text={<Editable as="span" id="closingCall.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="closingCall.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

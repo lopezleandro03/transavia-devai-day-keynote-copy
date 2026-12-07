@@ -34,7 +34,7 @@ export default function NeverAboutCodeSlide({ index }) {
           </div>
         </div>
       </div>
-      <BottomBar text={<Editable as="span" id="neverAboutCode.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="neverAboutCode.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

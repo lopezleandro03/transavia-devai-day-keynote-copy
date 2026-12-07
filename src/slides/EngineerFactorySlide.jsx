@@ -127,7 +127,7 @@ export default function EngineerFactorySlide({ index }) {
           Not a one-time setup. A reusable engineering asset whose effectiveness compounds over time.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="engineerFactory.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="engineerFactory.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

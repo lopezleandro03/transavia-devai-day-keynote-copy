@@ -47,7 +47,7 @@ export default function SoftwareFactorySlide({ index }) {
           </div>
         </div>
       </div>
-      <BottomBar text={<Editable as="span" id="softwareFactory.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="softwareFactory.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

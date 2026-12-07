@@ -13,7 +13,7 @@ export default function AgenticEngineerSlide({ index }) {
             The role is evolving
           </Editable>
           <Editable as="h2" id="agenticEngineer.title" className={styles.title}>
-            From writing code to engineering outcomes
+            From writing code to engineering software factories
           </Editable>
         </header>
 
@@ -65,7 +65,7 @@ export default function AgenticEngineerSlide({ index }) {
           The implementation is no longer the whole job. It is the output of an engineered system.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="agenticEngineer.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="agenticEngineer.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

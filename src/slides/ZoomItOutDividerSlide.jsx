@@ -19,7 +19,7 @@ export default function ZoomItOutDividerSlide({ index }) {
           The agentic SDLC
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="zoomItOut.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="zoomItOut.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

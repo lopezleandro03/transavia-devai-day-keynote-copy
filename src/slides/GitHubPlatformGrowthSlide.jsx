@@ -122,7 +122,7 @@ export default function GitHubPlatformGrowthSlide({ index }) {
         </p>
       </div>
 
-      <BottomBar text={<Editable as="span" id="githubGrowth.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="githubGrowth.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

@@ -121,7 +121,7 @@ export default function EvaluateTheOutcomesSlide({ index }) {
           Evaluation doesn't just close the cycle. It powers the next one.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="evaluateTheOutcomes.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="evaluateTheOutcomes.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

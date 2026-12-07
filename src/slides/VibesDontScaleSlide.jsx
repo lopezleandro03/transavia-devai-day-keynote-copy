@@ -104,7 +104,7 @@ export default function VibesDontScaleSlide({ index }) {
         </aside>
       </div>
 
-      <BottomBar text={<Editable as="span" id="vibesScale.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="vibesScale.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

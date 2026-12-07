@@ -29,7 +29,7 @@ export default function TrustYourProcessSlide({ index }) {
           Improve your process. Accelerate your factory.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="trustProcess.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="trustProcess.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

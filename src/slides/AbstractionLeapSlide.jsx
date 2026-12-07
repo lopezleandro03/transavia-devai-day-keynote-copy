@@ -25,7 +25,7 @@ export default function AbstractionLeapSlide({ index }) {
         </h2>
       </div>
 
-      <BottomBar text={<Editable as="span" id="abstractionLeap.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="abstractionLeap.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

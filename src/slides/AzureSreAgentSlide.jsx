@@ -66,7 +66,7 @@ export default function AzureSreAgentSlide({ index }) {
           Evaluation doesn't stop at deploy. Agents keep watching in production.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="azureSreAgent.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="azureSreAgent.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

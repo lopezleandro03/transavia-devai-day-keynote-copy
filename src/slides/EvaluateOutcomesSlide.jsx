@@ -13,7 +13,7 @@ export default function EvaluateOutcomesSlide({ index }) {
           className={styles.image}
         />
       </div>
-      <BottomBar text={<Editable as="span" id="evaluateOutcomes.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="evaluateOutcomes.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

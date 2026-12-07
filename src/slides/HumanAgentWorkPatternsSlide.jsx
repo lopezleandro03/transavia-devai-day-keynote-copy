@@ -269,7 +269,7 @@ export default function HumanAgentWorkPatternsSlide({ index }) {
         </section>
       </div>
 
-      <BottomBar text={<Editable as="span" id="humanAgentPatterns.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="humanAgentPatterns.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

@@ -104,7 +104,7 @@ export default function SpecifyTheWorkSlide({ index }) {
           The quality of the specification determines the quality of the output.
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="specifyWork.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="specifyWork.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

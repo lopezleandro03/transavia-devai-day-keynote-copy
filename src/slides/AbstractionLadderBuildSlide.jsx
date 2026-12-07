@@ -139,7 +139,7 @@ export default function AbstractionLadderBuildSlide({ index }) {
         </aside>
       </div>
 
-      <BottomBar text={<Editable as="span" id="abstractionLadder.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="abstractionLadder.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }

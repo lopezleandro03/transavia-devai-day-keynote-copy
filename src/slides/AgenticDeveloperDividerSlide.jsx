@@ -19,7 +19,7 @@ export default function AgenticDeveloperDividerSlide({ index }) {
           From vibes to engineered outcomes
         </Editable>
       </div>
-      <BottomBar text={<Editable as="span" id="agenticDeveloperDivider.footer">Transavia DevAI Day</Editable>} />
+      <BottomBar text={<Editable as="span" id="agenticDeveloperDivider.footer">Antea Group Keynote</Editable>} />
     </Slide>
   )
 }
