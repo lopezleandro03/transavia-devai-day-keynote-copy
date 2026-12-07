@@ -116,24 +116,27 @@
 }
 
 .questionMark {
+  --warning-ink: var(--destructive, color-mix(in srgb, var(--pink) 60%, var(--orange)));
   display: inline-grid;
   width: 26px;
   height: 26px;
   margin-left: 7px;
   place-items: center;
   vertical-align: middle;
-  border-radius: 50%;
-  background: var(--purple);
-  color: var(--card);
+  box-sizing: border-box;
+  border: 2px solid var(--warning-ink);
+  border-radius: 5px;
+  background: color-mix(in srgb, var(--warning-ink) 12%, var(--card));
+  color: var(--warning-ink);
   font-size: 21px;
   opacity: 0;
-  transform: scale(0.7);
+  transform: rotate(-18deg) scale(0.7);
   transition: opacity 200ms ease, transform 250ms ease;
 }
 
 .questionRevealed {
   opacity: 1;
-  transform: scale(1);
+  transform: rotate(12deg) scale(1);
 }
 
 .roleEra {
