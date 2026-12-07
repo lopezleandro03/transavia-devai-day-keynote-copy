@@ -1,18 +1,12 @@
-import { useEffect, useState } from 'react'
-import { BottomBar, Editable, Slide, useSlides } from '@deckio/deck-engine'
+import { BottomBar, Editable, Slide, useDisclosure } from '@deckio/deck-engine'
 import styles from './SoftwareFactoryVideoSlide.module.css'
 
 const videoTitle = 'The factory mindset: Agentic workflows in production'
 const videoId = 'TYhsC-S-Fx0'
+const startSeconds = 309
 
 export default function SoftwareFactoryVideoSlide({ index }) {
-  const { current } = useSlides()
-  const isActive = current === index
-  const [started, setStarted] = useState(false)
-
-  useEffect(() => {
-    if (!isActive) setStarted(false)
-  }, [isActive])
+  const { step, next, isActive, exporting } = useDisclosure(1, { index })
 
   return (
     <Slide index={index} className={styles.slide}>
@@ -25,10 +19,10 @@ export default function SoftwareFactoryVideoSlide({ index }) {
           {videoTitle}
         </Editable>
         <div className={styles.player}>
-          {isActive && started ? (
+          {isActive && !exporting && step > 0 ? (
             <iframe
               className={styles.embed}
-              src={`https://www.youtube.com/embed/${videoId}?autoplay=1&playsinline=1`}
+              src={`https://www.youtube.com/embed/${videoId}?autoplay=1&playsinline=1&start=${startSeconds}`}
               title={videoTitle}
               allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
               referrerPolicy="strict-origin-when-cross-origin"
@@ -40,7 +34,7 @@ export default function SoftwareFactoryVideoSlide({ index }) {
               className={styles.play}
               onClick={(event) => {
                 event.stopPropagation()
-                setStarted(true)
+                next()
               }}
             >
               <span className={styles.playIcon} aria-hidden="true">▶</span>
@@ -50,7 +44,7 @@ export default function SoftwareFactoryVideoSlide({ index }) {
         </div>
         <a
           className={styles.watchLink}
-          href={`https://www.youtube.com/watch?v=${videoId}`}
+          href={`https://www.youtube.com/watch?v=${videoId}&t=${startSeconds}s`}
           target="_blank"
           rel="noopener noreferrer"
           onClick={(event) => event.stopPropagation()}

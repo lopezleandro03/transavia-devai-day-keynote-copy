@@ -31,7 +31,7 @@
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  gap: 16px;
+  gap: 12px;
   min-height: 0;
 }
 
@@ -46,7 +46,7 @@
 
 .player {
   position: relative;
-  width: min(100%, 800px, 105vh);
+  width: min(100%, 960px, 124vh);
   aspect-ratio: 16 / 9;
   overflow: hidden;
   border: 1px solid var(--border);
