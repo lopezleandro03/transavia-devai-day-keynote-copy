@@ -55,7 +55,8 @@ function ExpArrow({ gradientId }) {
 }
 
 export default function AbstractionLadderBuildSlide({ index }) {
-  const { isRevealed, setStep } = useDisclosure(tiers.length, { index })
+  const { isRevealed, setStep } = useDisclosure(tiers.length + 1, { index })
+  const showQuestion = isRevealed(tiers.length)
 
   return (
     <Slide index={index} className={styles.slide}>
@@ -79,9 +80,19 @@ export default function AbstractionLadderBuildSlide({ index }) {
               <div className={styles.tierGroup}>
                 <article className={`${styles.tier} ${styles[tier.tone]} ${visible ? styles.visible : styles.hidden}`}>
                   <div className={styles.role}>
-                    <Editable as="span" id={`abstractionLadder.tiers.${tier.id}.role`} className={styles.roleName}>
-                      {tier.role}
-                    </Editable>
+                    <span className={styles.roleName}>
+                      <Editable as="span" id={`abstractionLadder.tiers.${tier.id}.role`}>
+                        {tier.role}
+                      </Editable>
+                      {tier.id === 'vibe-coders' && (
+                        <span
+                          className={`${styles.questionMark} ${showQuestion ? styles.questionRevealed : ''}`}
+                          aria-hidden={!showQuestion}
+                        >
+                          ?
+                        </span>
+                      )}
+                    </span>
                     <Editable as="span" id={`abstractionLadder.tiers.${tier.id}.era`} className={styles.roleEra}>
                       {tier.era}
                     </Editable>
