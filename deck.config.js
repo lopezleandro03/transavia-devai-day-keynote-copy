@@ -9,6 +9,7 @@ import { GenericThankYouSlide as ThankYouSlide } from '@deckio/deck-engine'
 import AgenticEngineerSlide from './src/slides/AgenticEngineerSlide.jsx'
 import SpecifyTheWorkSlide from './src/slides/SpecifyTheWorkSlide.jsx'
 import SoftwareFactorySlide from './src/slides/SoftwareFactorySlide.jsx'
+import SoftwareFactoryVideoSlide from './src/slides/SoftwareFactoryVideoSlide.jsx'
 import EvaluateOutcomesSlide from './src/slides/EvaluateOutcomesSlide.jsx'
 import TrustYourProcessSlide from './src/slides/TrustYourProcessSlide.jsx'
 import EngineerFactorySlide from './src/slides/EngineerFactorySlide.jsx'
@@ -51,6 +52,7 @@ export default {
     SddFrameworksSlide,
     EngineerFactorySlide,
     SoftwareFactorySlide,
+    SoftwareFactoryVideoSlide,
     TrustYourProcessSlide,
     EvaluateTheOutcomesSlide,
     AzureSreAgentSlide,

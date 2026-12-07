@@ -1,0 +1,98 @@
+.slide {
+  background: var(--background);
+  padding: 0 0 44px 0;
+}
+
+.orb1,
+.orb2 {
+  opacity: 0.2;
+}
+
+.orb1 {
+  width: 420px;
+  height: 420px;
+  top: -100px;
+  right: -60px;
+  background: radial-gradient(circle, var(--accent), transparent 72%);
+}
+
+.orb2 {
+  width: 320px;
+  height: 320px;
+  bottom: -40px;
+  left: 100px;
+  background: radial-gradient(circle, var(--purple), transparent 76%);
+}
+
+.body {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  min-height: 0;
+}
+
+.title {
+  margin: 0;
+  color: var(--foreground);
+  font-size: clamp(24px, 3vw, 42px);
+  line-height: 1.12;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.player {
+  position: relative;
+  width: min(100%, 800px, 105vh);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: var(--shadow-elevated);
+}
+
+.play,
+.embed {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.play {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 14px;
+  background: radial-gradient(ellipse at center, color-mix(in srgb, var(--accent) 18%, var(--card)), var(--card) 75%);
+  color: var(--foreground);
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+}
+
+.play:focus-visible {
+  outline: 3px solid var(--foreground);
+  outline-offset: -5px;
+}
+
+.playIcon {
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--foreground);
+  font-size: 27px;
+}
+
+.watchLink {
+  color: var(--muted-foreground);
+  font-size: 15px;
+}
