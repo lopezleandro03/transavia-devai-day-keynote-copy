@@ -256,7 +256,11 @@ export default function HumanAgentWorkPatternsSlide({ index }) {
               className={`${styles.takeaway} ${takeawayRevealed ? styles.takeawayRevealed : styles.takeawayPending}`}
               aria-hidden={!takeawayRevealed}
             >
-              <span className={styles.takeawayArrow} aria-hidden="true">✈</span>
+              <span className={styles.takeawayArrow} aria-hidden="true">
+                <svg width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" focusable="false">
+                  <path d="M2 16h20M6 20V5m12 15V5M2 12c2-1 3-3 4-6 2 4 4 6 6 6s4-2 6-6c1 3 2 5 4 6M9 11v5m3-4v4m3-5v5" />
+                </svg>
+              </span>
               <Editable as="p" id="humanAgentPatterns.takeaway" className={styles.takeawayText}>
                 Every generation expands the unit of work AI can own.
               </Editable>
