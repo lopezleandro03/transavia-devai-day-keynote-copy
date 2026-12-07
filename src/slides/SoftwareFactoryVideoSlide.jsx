@@ -4,6 +4,7 @@ import styles from './SoftwareFactoryVideoSlide.module.css'
 const videoTitle = 'The factory mindset: Agentic workflows in production'
 const videoId = 'TYhsC-S-Fx0'
 const startSeconds = 309
+const endSeconds = 415
 
 export default function SoftwareFactoryVideoSlide({ index }) {
   const { step, next, isActive, exporting } = useDisclosure(1, { index })
@@ -22,7 +23,7 @@ export default function SoftwareFactoryVideoSlide({ index }) {
           {isActive && !exporting && step > 0 ? (
             <iframe
               className={styles.embed}
-              src={`https://www.youtube.com/embed/${videoId}?autoplay=1&playsinline=1&start=${startSeconds}`}
+              src={`https://www.youtube.com/embed/${videoId}?autoplay=1&playsinline=1&start=${startSeconds}&end=${endSeconds}`}
               title={videoTitle}
               allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
               referrerPolicy="strict-origin-when-cross-origin"
